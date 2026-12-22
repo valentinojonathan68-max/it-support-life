@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT SUPPORT LIFE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo">IT SUPPORT <span>LIFE</span></div>
+
+    <div class="player-info">
+        <div class="player-level">
+            <strong id="levelText">LEVEL 1</strong>
+            <div class="xp-track">
+                <div id="xpBar"></div>
+            </div>
+            <small id="xpText">0 / 100 XP</small>
+        </div>
+        <div class="coins">🪙 <span id="coinText">0</span></div>
+    </div>
+</header>
+
+<main>
+    <section id="homePage" class="page active">
+        <div class="hero">
+            <div class="eyebrow">WELCOME TO YOUR NEW CAREER</div>
+            <h1>IT SUPPORT <span>LIFE</span></h1>
+            <p>Build your skills. Solve problems. Become a professional IT Support.</p>
+            <button class="primary-btn" onclick="showPage('missionsPage')">START YOUR CAREER →</button>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-card" onclick="showPage('missionsPage')">
+                <div class="menu-icon">▣</div>
+                <h2>MISSIONS</h2>
+                <p>Complete IT Support tasks and earn rewards.</p>
+                <span>OPEN MISSION CENTER →</span>
+            </div>
+
+            <div class="menu-card" onclick="showPage('trainingPage')">
+                <div class="menu-icon">⌘</div>
+                <h2>TRAINING</h2>
+                <p>Improve your technical knowledge and skills.</p>
+                <span>START TRAINING →</span>
+            </div>
+
+            <div class="menu-card" onclick="showPage('homeRoomPage')">
+                <div class="menu-icon">⌂</div>
+                <h2>MY HOME</h2>
+                <p>Your personal space after work.</p>
+                <span>ENTER MY HOME →</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="missionsPage" class="page">
+        <button class="back-btn" onclick="showPage('homePage')">← BACK TO HOME</button>
+
+        <div class="section-heading">
+            <div class="eyebrow">YOUR DAILY RESPONSIBILITIES</div>
+            <h1>MISSION <span>CENTER</span></h1>
+            <p>Complete assignments to gain experience and rewards.</p>
+        </div>
+
+        <div class="mission-list">
+            <article class="mission-card">
+                <div class="mission-number">MISSION 01</div>
+                <span class="difficulty easy">EASY</span>
+                <h2>PC NO INTERNET</h2>
+                <p>A computer cannot connect to the internet. Investigate the possible cause.</p>
+                <div class="reward">+50 XP &nbsp; +100 COINS</div>
+                <div id="internetStatus" class="mission-status">NOT COMPLETED</div>
+                <button id="internetButton" onclick="startMission('internet')">START MISSION</button>
+            </article>
+
+            <article class="mission-card">
+                <div class="mission-number">MISSION 02</div>
+                <span class="difficulty easy">EASY</span>
+                <h2>PRINTER OFFLINE</h2>
+                <p>An employee reports that the office printer is not responding.</p>
+                <div class="reward">+40 XP &nbsp; +80 COINS</div>
+                <div id="printerStatus" class="mission-status">NOT COMPLETED</div>
+                <button id="printerButton" onclick="startMission('printer')">START MISSION</button>
+            </article>
+
+            <article class="mission-card">
+                <div class="mission-number">MISSION 03</div>
+                <span class="difficulty medium">MEDIUM</span>
+                <h2>LAN CABLE CRIMPING</h2>
+                <p>Prepare an Ethernet cable and complete the crimping process.</p>
+                <div class="reward">+100 XP &nbsp; +200 COINS</div>
+                <div id="crimpingStatus" class="mission-status">NOT COMPLETED</div>
+                <button id="crimpingButton" onclick="startMission('crimping')">START MISSION</button>
+            </article>
+
+            <article class="mission-card senior-card">
+                <div class="mission-number">MISSION 04</div>
+                <span class="difficulty hard">ADVANCED</span>
+                <h2>THE SENIOR EXAM</h2>
+                <p>A challenging technical assessment designed to test your troubleshooting and infrastructure knowledge.</p>
+                <div class="reward">+250 XP &nbsp; +500 COINS</div>
+                <div id="seniorStatus" class="mission-status">NOT COMPLETED</div>
+                <button id="seniorButton" onclick="startMission('senior')">START EXAM</button>
+            </article>
+        </div>
+    </section>
+
+    <section id="missionPage" class="page">
+        <button class="back-btn" onclick="showPage('missionsPage')">← BACK TO MISSIONS</button>
+        <div class="section-heading">
+            <div class="eyebrow">ASSIGNMENT DETAILS</div>
+            <h1 id="missionTitle">MISSION</h1>
+        </div>
+
+        <div class="work-panel">
+            <h2>JOB REPORT</h2>
+            <p id="missionDescription"></p>
+
+            <div class="senior-note">
+                <strong> SENIOR'S NOTE</strong>
+                <p id="missionNote"></p>
+            </div>
+
+            <div id="troubleshootingArea"></div>
+        </div>
+    </section>
+
+    <section id="trainingPage" class="page">
+        <button class="back-btn" onclick="showPage('homePage')">← BACK TO HOME</button>
+        <div class="section-heading">
+            <div class="eyebrow">IMPROVE YOUR KNOWLEDGE</div>
+            <h1>TRAINING <span>CENTER</span></h1>
+        </div>
+        <div class="work-panel">
+            <h2>COMING SOON</h2>
+            <p>Training modules will be available in a future update.</p>
+        </div>
+    </section>
+
+    <section id="homeRoomPage" class="page">
+        <button class="back-btn" onclick="showPage('homePage')">← BACK TO HOME</button>
+        <div class="section-heading">
+            <div class="eyebrow">YOUR PERSONAL SPACE</div>
+            <h1>MY <span>HOME</span></h1>
+        </div>
+        <div class="room-panel">
+            <div class="room-screen">
+                <div class="room-computer">▣</div>
+                <h2>YOUR BEDROOM</h2>
+                <p>A place to rest after a long day of IT Support work.</p>
+                <div class="room-level" id="roomLevel">LEVEL 1 PLAYER</div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
