@@ -82,6 +82,17 @@ const missions = {
             }
         ]
     },
+    
+        crimping: {
+        title: "LAN CABLE CRIMPING",
+        description:
+            "Prepare an Ethernet cable and complete the crimping process.",
+        note:
+            "Prepare the required tools, arrange the wires using T568B, attach the RJ45 connector, and test the cable.",
+        xp: 100,
+        coins: 200,
+        questions: []
+    },
 
     senior: {
         title: "THE SENIOR EXAM",
