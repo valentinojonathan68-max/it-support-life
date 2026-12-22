@@ -83,7 +83,7 @@ const missions = {
         ]
     },
     
-        crimping: {
+    crimping: {
         title: "LAN CABLE CRIMPING",
         description:
             "Prepare an Ethernet cable and complete the crimping process.",
